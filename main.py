@@ -1,2 +1,3 @@
-"Hello, that is my first commit!"
+
+"Hello someone, that is now a second commit!"
 
